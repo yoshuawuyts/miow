@@ -19,6 +19,9 @@ jobs:
     steps:
     - uses: actions/checkout@master
 
+    - name: Generate lockfile
+      run: cargo generate-lockfile
+
     - name: Install ${{ matrix.rust }}
       run: rustup install ${{ matrix.rust }} --component clippy
 
