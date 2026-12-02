@@ -21,7 +21,7 @@ targets = ["aarch64-pc-windows-msvc", "i686-pc-windows-msvc", "x86_64-pc-windows
 maintenance = { status = "as-is" }
 
 [dependencies.windows-sys]
-version = ">=0.60, <=0.61"
+version = ">=0.60, <0.102"
 features = [
   "Win32_Foundation",
   "Win32_Networking_WinSock",
